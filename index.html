@@ -1,125 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f7f1e8">
-<title>A little something for Reham ♡</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#f4eee5" />
+<title>A Little Room for Reham</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
-:root{--cream:#f7f1e8;--paper:#fffdf8;--beige:#e8dccb;--brown:#806b59;--ink:#55483e;--rose:#d8b9b0;--line:#e6dbce}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}
-button{font:inherit}
-.wrap{width:min(980px,90%);margin:auto}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:12px;letter-spacing:1.5px;color:#8b7968}
-.logo{font-family:'Playfair Display',serif;font-size:20px;letter-spacing:0}
-.hero{min-height:660px;display:grid;place-items:center;text-align:center;padding:65px 0 80px;position:relative}
-.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#9b8069}
-h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
-h1{font-size:clamp(54px,10vw,100px);line-height:1.02;margin:22px 0 16px}
-h1 em{color:#a58a74}
-.subtitle{font-size:14px;color:#8b7968;line-height:1.8}
-.hero-note{margin:35px auto 0;padding:14px 22px;border:1px solid var(--line);border-radius:40px;background:#ffffff75;font-size:12px;color:#8b7968;display:inline-block}
-.spark{position:absolute;color:#b49b84;font-size:20px}
-.s1{top:18%;left:13%}.s2{top:28%;right:12%}.s3{bottom:19%;left:19%}.s4{bottom:14%;right:18%}
-section{padding:80px 0}
-.section-head{text-align:center;margin-bottom:35px}
-.section-head h2{font-size:clamp(32px,5vw,46px);margin:10px 0}
-.section-head p{font-size:13px;color:#958473}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:start}
-.photo{background:var(--paper);padding:11px 11px 36px;box-shadow:0 8px 24px #705b4612;transform:rotate(var(--r));transition:.25s}
-.photo:hover{transform:rotate(0) translateY(-5px)}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#eee5d9}
-.photo small{display:block;text-align:center;margin-top:12px;font-family:'Playfair Display',serif;font-style:italic;color:#8b7968}
-.note-card{max-width:680px;margin:auto;background:var(--paper);border:1px solid var(--line);padding:clamp(25px,6vw,55px);text-align:center;box-shadow:0 12px 35px #705b460b}
-.note-card h2{font-size:38px;margin:12px 0 22px}
-.note-card p{font-family:'Playfair Display',serif;font-size:18px;line-height:1.9;color:#756454}
-button.primary{border:0;background:var(--brown);color:white;border-radius:30px;padding:13px 23px;cursor:pointer;margin-top:18px;font-size:12px;letter-spacing:.5px;transition:.2s}
-button.primary:hover{background:#655241;transform:translateY(-2px)}
-.letter{display:none;text-align:left;margin-top:25px;padding:25px;background:#f8f2e9;border:1px dashed #d6c6b4;line-height:1.9;font-family:'Playfair Display',serif;font-size:17px}
-.letter.show{display:block;animation:appear .5s ease}
-@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.things{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.thing{padding:25px 17px;text-align:center;background:#fffdf8a6;border:1px solid var(--line);border-radius:4px}
-.thing span{font-size:24px}.thing h3{font-size:19px;margin:12px 0 7px}.thing p{font-size:12px;line-height:1.7;color:#8b7968;margin:0}
-.final{background:#eee4d7;text-align:center;padding:75px 20px}
-.final h2{font-size:clamp(35px,6vw,56px);margin:12px 0}
-.final p{font-family:'Playfair Display',serif;font-style:italic;color:#806b59}
-footer{text-align:center;padding:25px;font-size:11px;color:#a18e7c}
-@media(max-width:650px){.hero{min-height:570px}.gallery{grid-template-columns:repeat(2,1fr);gap:13px}.photo{padding:7px 7px 27px}.things{grid-template-columns:1fr}.thing{padding:20px}.spark{opacity:.5}section{padding:60px 0}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--paper:#f5efe6;--paper2:#eee4d7;--ink:#57483d;--muted:#8b7969;--rose:#c99e91;--line:#d9cabb;--green:#87917b;--shadow:0 18px 50px #67513a18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");z-index:5}
+button{font:inherit;color:inherit}.page{width:min(1060px,calc(100% - 34px));margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;padding:23px 0;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.tiny-mark{display:flex;align-items:center;gap:8px}.tiny-mark span{width:7px;height:7px;background:var(--rose);border-radius:50%}.hero{position:relative;min-height:570px;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:28px;padding:38px 5.5% 60px;background:#eee4d7;border:1px solid #e4d8c9;border-radius:5px;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;width:380px;height:380px;border:1px solid #d6c6b5;border-radius:50%;right:-135px;top:-180px;box-shadow:0 0 0 25px #eee4d733,0 0 0 50px #eee4d722}.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:20px}.hero h1{font:500 clamp(47px,7vw,82px)/.98 'Playfair Display',serif;letter-spacing:-.045em;margin:0;max-width:550px}.hero h1 em{color:#a67f70;font-weight:500}.intro{max-width:370px;color:#78695c;line-height:1.8;font-size:14px;margin:25px 0 27px}.pill{display:inline-flex;align-items:center;gap:9px;padding:12px 17px;border:1px solid #cdbbab;border-radius:30px;background:#f7f1e9;font-size:11px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:.25s}.pill:hover{background:#e5d7c7;transform:translateY(-2px)}.room-art{height:400px;position:relative;display:flex;align-items:center;justify-content:center}.sun{position:absolute;width:290px;height:290px;border-radius:50%;background:#dfcdb8;opacity:.75}.window{position:absolute;width:210px;height:260px;border:8px solid #f5eee4;outline:1px solid #cdbba8;background:linear-gradient(145deg,#d9d2c0,#f1dfc8 60%,#c7b7a0);top:22px;right:13px;box-shadow:12px 12px 0 #d9cbbb}.window:before,.window:after{content:"";position:absolute;background:#f5eee4}.window:before{width:6px;top:0;bottom:0;left:50%;transform:translateX(-50%)}.window:after{height:6px;left:0;right:0;top:50%}.plant{position:absolute;right:0;bottom:36px;font-size:40px;transform:rotate(-12deg)}.guitar{position:absolute;width:210px;height:320px;left:13px;bottom:9px;filter:drop-shadow(8px 13px 8px #725b4430);transform:rotate(-8deg)}.guitar .neck{position:absolute;width:25px;height:220px;background:linear-gradient(90deg,#78533b,#b1845a,#6d4933);left:94px;top:0;border-radius:7px}.guitar .head{position:absolute;width:39px;height:62px;background:#79543b;left:87px;top:-15px;border-radius:12px 12px 6px 6px}.guitar .body{position:absolute;width:150px;height:160px;left:31px;bottom:0;background:radial-gradient(ellipse at 38% 30%,#d9aa70,#a66d43 65%,#70452e);border:5px solid #845638;border-radius:48% 48% 45% 45%}.guitar .body:before{content:"";position:absolute;width:48px;height:48px;border-radius:50%;background:#49352a;left:46px;top:49px;border:5px solid #d8b27f}.guitar .body:after{content:"";position:absolute;width:4px;height:100%;background:#ead6b4;left:72px;top:-160px;box-shadow:8px 0 #d6c09d}.note{position:absolute;color:#a78370;font:italic 38px 'Playfair Display',serif}.n1{left:10px;top:20px}.n2{right:5px;bottom:90px;font-size:30px}.room-caption{position:absolute;bottom:0;right:8px;font:italic 13px 'Playfair Display',serif;color:#8e7866}
+.section{padding:90px 0 20px}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:27px}.section h2{font:500 clamp(30px,4vw,43px)/1.1 'Playfair Display',serif;margin:0}.section-head p{font-size:11px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin:0 0 5px}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.photo-card{background:#fffaf3;padding:11px 11px 17px;box-shadow:0 10px 28px #6b55401a;transform:rotate(var(--tilt));transition:transform .3s}.photo-card:hover{transform:rotate(0) translateY(-5px)}.photo-card img{display:block;width:100%;aspect-ratio:4/4.5;object-fit:cover;background:#e6d9ca}.photo-card .placeholder{width:100%;aspect-ratio:4/4.5;display:grid;place-items:center;background:linear-gradient(145deg,#e7dacc,#f5eee5);color:#9c8977;font:italic 15px 'Playfair Display',serif}.photo-card p{text-align:center;font:italic 14px 'Playfair Display',serif;color:#806e5e;margin:13px 0 0}.music-section{margin:75px 0 10px;padding:34px 7%;background:#eee5d9;border:1px solid #dfd1c1;display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center}.music-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8b7969;margin-bottom:10px}.music-section h2{font:500 34px/1.1 'Playfair Display',serif;margin:0 0 10px}.music-section p{font-size:13px;line-height:1.7;color:#78695c;margin:0}.music-player{background:#f8f3ec;border:1px solid #d9cabb;padding:18px 20px;display:flex;align-items:center;gap:15px;box-shadow:0 8px 22px #6b554012}.music-disc{width:48px;height:48px;flex:0 0 48px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#f4e8d9 0 16%,#9b8069 17% 21%,#c9a998 22% 100%);color:#fff;font-size:17px}.music-meta{min-width:0;flex:1}.music-meta strong{display:block;font:500 16px 'Playfair Display',serif;color:#57483d}.music-meta span{display:block;font-size:10px;color:#8b7969;margin-top:4px;letter-spacing:.04em}.music-player audio{width:100%;height:34px;margin-top:10px;accent-color:#a78370}.note-section{margin:90px 0 70px;background:#e9dfd2;padding:45px 8%;display:grid;grid-template-columns:.7fr 1.3fr;gap:40px;align-items:center;border:1px solid #dfd1c1}.envelope-wrap{text-align:center}.envelope{border:0;background:transparent;cursor:pointer;position:relative;width:170px;height:120px;filter:drop-shadow(0 8px 10px #6b554022);transition:.3s}.envelope:hover{transform:translateY(-5px)}.env-back{position:absolute;inset:0;background:#c9a998;border-radius:4px}.env-front{position:absolute;bottom:0;left:0;width:0;height:0;border-left:85px solid #d9b9a7;border-right:85px solid #d9b9a7;border-top:65px solid transparent;border-bottom:55px solid #cba997}.env-flap{position:absolute;top:0;left:0;width:0;height:0;border-left:85px solid transparent;border-right:85px solid transparent;border-top:70px solid #b88e7e;transform-origin:top;transition:.5s;z-index:2}.envelope.open .env-flap{transform:rotateX(180deg)}.heart{position:absolute;z-index:3;top:44px;left:75px;color:#f8eee5;font-size:20px}.letter-label{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#8c7565;margin-top:18px}.letter-copy h2{font:500 35px 'Playfair Display',serif;margin:0 0 12px}.letter-copy p{font-size:14px;line-height:1.85;color:#78685b;margin:0;max-width:530px}.letter-reveal{display:none;margin-top:18px;padding:18px 20px;background:#f7f1e9;border-left:2px solid var(--rose);font:italic 16px/1.8 'Playfair Display',serif;color:#705b4d}.letter-reveal.show{display:block;animation:fade .5s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.footer{text-align:center;padding:15px 0 45px;color:#998675;font:italic 14px 'Playfair Display',serif}.footer span{color:#b88779}
+@media(max-width:700px){.topbar{padding:17px 0}.hero{grid-template-columns:1fr;padding:42px 25px 25px;min-height:auto;gap:0}.hero h1{font-size:58px}.intro{font-size:13px}.room-art{height:300px;margin-top:5px}.sun{width:220px;height:220px}.window{width:155px;height:205px;right:8px;top:15px}.guitar{transform:scale(.78) rotate(-8deg);transform-origin:bottom left;left:0;bottom:0}.photos{gap:10px}.photo-card{padding:7px 7px 12px}.photo-card p{font-size:11px}.section{padding-top:65px}.section-head{display:block}.section-head p{margin-top:8px}.note-section{grid-template-columns:1fr;padding:35px 22px;gap:22px;margin:65px 0 45px}.letter-copy{text-align:center}.letter-copy h2{font-size:30px}.letter-copy p{font-size:13px}.letter-reveal{text-align:left;font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<nav><div class="logo">a little something ♡</div><div>MADE WITH LOVE</div></nav>
+<div class="page">
+  <nav class="topbar"><div class="tiny-mark"><span></span> A small birthday surprise</div><div>made with love · for Reham</div></nav>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">A little place on the internet · just for you</div>
+        <h1>A little room<br>for <em>Reham.</em></h1>
+        <p class="intro">For the girl who makes ordinary days feel a little softer, who loves music, pretty things, and somehow turns a random meeting into a lovely friendship.</p>
+        <button class="pill" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Come on in <span>↘</span></button>
+      </div>
+      <div class="room-art" aria-label="Illustration of a cozy music room with a guitar">
+        <div class="sun"></div><div class="window"></div>
+        <div class="guitar"><div class="head"></div><div class="neck"></div><div class="body"></div></div>
+        <span class="note n1">♪</span><span class="note n2">♫</span>
+        <div class="plant">✿</div><div class="room-caption">slow songs & soft afternoons</div>
+      </div>
+    </section>
+    <section class="section" id="memories">
+      <div class="section-head"><div><p>little snapshots</p><h2>Three moments, kept close.</h2></div><p>our tiny photo corner</p></div>
+      <div class="photos">
+        <article class="photo-card" style="--tilt:-2deg"><img src="reham-sunlit-polaroid.jpg" alt="A memory with Reham" onerror="this.replaceWith(makePlaceholder('your first photo'))"><p>one of my favourites</p></article>
+        <article class="photo-card" style="--tilt:1.5deg"><img src="reham-golden-hour-note.jpg" alt="A memory with Reham" onerror="this.replaceWith(makePlaceholder('your second photo'))"><p>a little piece of us</p></article>
+        <article class="photo-card" style="--tilt:-1deg"><img src="reham-little-melody.jpg" alt="A memory with Reham" onerror="this.replaceWith(makePlaceholder('your third photo'))"><p>keep this one forever</p></article>
+      </div>
+    </section>
+    <section class="music-section" id="music">
+      <div>
+        <div class="music-kicker">a song for this little room</div>
+        <h2>Press play, Reham.</h2>
+        <p>A little soundtrack for your birthday. I picked this one for you ♡</p>
+      </div>
+      <div class="music-player">
+        <div class="music-disc" aria-hidden="true">♪</div>
+        <div class="music-meta">
+          <strong>Our little soundtrack</strong>
+          <span>one song, just for you</span>
+          <audio controls preload="none">
+            <source src="roomside-melody.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+        </div>
+      </div>
+    </section>
+    <section class="note-section">
+      <div class="envelope-wrap"><button class="envelope" id="envelope" aria-label="Open the birthday letter" aria-expanded="false"><span class="env-back"></span><span class="env-flap"></span><span class="env-front"></span><span class="heart">♥</span></button><div class="letter-label">a little note for you · tap to open</div></div>
+      <div class="letter-copy"><h2>To my lovely Reham,</h2><p>Some friendships happen so naturally that you almost forget they started by chance. I'm really glad that chance brought us together.</p><div class="letter-reveal" id="letter">Even when life gets busy and we don't talk every day, it never feels like we've become strangers. We just pick up where we left off, and suddenly hours have passed. I hope this year brings you beautiful songs, lovely surprises, and all the little things that make you happy. Happy birthday, you lovely human. ♡</div></div>
+    </section>
+  </main>
+  <footer class="footer">a little room, a little music, and lots of love <span>♡</span></footer>
 </div>
-
-<header class="hero wrap">
-<span class="spark s1">✳</span><span class="spark s2">♡</span><span class="spark s3">✧</span><span class="spark s4">✳</span>
-<div>
-<div class="eyebrow">a little birthday page for</div>
-<h1>Reham<em>.</em></h1>
-<p class="subtitle">For a lovely human, a guitar player, and one of my favourite coincidences.</p>
-<div class="hero-note">a tiny corner of the internet, just for you ♡</div>
-</div>
-</header>
-
-<section>
-<div class="wrap">
-<div class="section-head"><div class="eyebrow">little pieces of us</div><h2>Some memories</h2><p>A few moments I’m glad I get to keep.</p></div>
-<div class="gallery">
-<!-- Add your three photos in the photos folder using these exact filenames -->
-<div class="photo" style="--r:-2deg"><img src="photos/photo1.jpg" alt="A memory"><small>one lovely day ♡</small></div>
-<div class="photo" style="--r:2deg"><img src="photos/photo2.jpg" alt="A memory"><small>you being you</small></div>
-<div class="photo" style="--r:-1deg"><img src="photos/photo3.jpg" alt="A memory"><small>a little moment</small></div>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap">
-<div class="note-card">
-<div class="eyebrow">open when you're ready</div>
-<h2>A little letter for you</h2>
-<p>Some people enter your life so casually, and somehow become part of your favourite days.</p>
-<button class="primary" id="openLetter" type="button">open your letter ♡</button>
-<div class="letter" id="letter">
-Happy birthday, Reham! ♡<br><br>
-I’m really glad that random coincidence brought us together last year. It’s funny how quickly we became close, how easily we found the same kind of humour and the same little world.<br><br>
-Even with a city between us, I never feel like we have to start over. We can go quiet for a while, then talk for hours as if nothing changed. I hope you know how loved and appreciated you are.<br><br>
-Keep being your lovely, cute, music-loving, guitar-playing self. I hope this new year brings you beautiful things, good songs, soft days, and so many reasons to smile.<br><br>
-I’m very lucky to have you. Happy birthday, you ♡
-</div>
-</div>
-</div>
-</section>
-
-<section>
-<div class="wrap">
-<div class="section-head"><div class="eyebrow">the reham appreciation corner</div><h2>Things that feel like you</h2><p>Because some things are just so unmistakably you.</p></div>
-<div class="things">
-<div class="thing"><span>🎸</span><h3>Little melodies</h3><p>Guitar strings, favourite songs, and music that makes an ordinary day better.</p></div>
-<div class="thing"><span>🌷</span><h3>All things lovely</h3><p>The cute, thoughtful, pretty little things that make life feel softer.</p></div>
-<div class="thing"><span>☁️</span><h3>Our kind of talks</h3><p>Even after a quiet spell, somehow we always have a thousand things to say.</p></div>
-</div>
-</div>
-</section>
-
-<div class="final">
-<div class="eyebrow">one last thing</div>
-<h2>So glad it was you.</h2>
-<p>Happy birthday, Reham. Keep being wonderfully you ♡</p>
-<div style="font-size:23px;margin-top:25px;color:#a58a74">✧ ♡ ✧</div>
-</div>
-<footer>made with love, just for Reham · ♡</footer>
 <script>
-document.getElementById('openLetter').addEventListener('click',function(){
- const letter=document.getElementById('letter');
- letter.classList.toggle('show');
- this.textContent=letter.classList.contains('show')?'close your letter ♡':'open your letter ♡';
-});
+function makePlaceholder(label){const el=document.createElement('div');el.className='placeholder';el.textContent=label;return el}
+const envelope=document.getElementById('envelope');const letter=document.getElementById('letter');
+envelope.addEventListener('click',()=>{const opened=letter.classList.toggle('show');envelope.classList.toggle('open',opened);envelope.setAttribute('aria-expanded',String(opened));});
 </script>
 </body>
 </html>
